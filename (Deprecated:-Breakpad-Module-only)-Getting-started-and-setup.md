@@ -1,6 +1,8 @@
 # Getting started and setup
 
-This page will go through all the steps to get started and set up using the Godot Backtrace module. Currently the module supports only the Linux platform, so this page is written assuming you are on Linux. As new platforms are added, this page will change accordingly.
+This page will go through all the steps to get started and set up using the Godot Backtrace module. The `Breakpad` module supports only the Linux platform, so this page is written assuming you are on Linux. As new platforms are added, this page will change accordingly.
+
+**NOTE: The `Breakpad` module is no longer supported!** It is still provided on the `Breakpad_Module_Backup` branch in case anyone needs it. If possible, please use the `Crashpad` module in the `main` branch, as it supports all major desktop operating systems and is actively maintained. The instructions on this page only apply to the `Breakpad` module.
 
 ## Getting started
 
