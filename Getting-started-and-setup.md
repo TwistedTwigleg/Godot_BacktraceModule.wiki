@@ -65,7 +65,7 @@ For now, use the following properties:
 
 The rest of the properties you can leave blank. When finished, it should look like this:
 
-TODO - add image here!
+![Image showing property inspector setup with values](https://github.com/TwistedTwigleg/Godot_BacktraceModule/blob/main/wiki_images/Crashpad_GettingStarted_InitialPropertySetup.png)
 
 Next, add a script to the Crashpad node, name it `automatic_crash_report.gd`, and paste the following:
 
@@ -108,7 +108,7 @@ Next, copy the long string after the URL that should look something like `123456
 
 Once done, the Crashpad node in your inspector should look something like this:
 
-TODO - add image here
+![Completed inspector setup for Crashpad node](https://github.com/TwistedTwigleg/Godot_BacktraceModule/blob/main/wiki_images/Crashpad_GettingStarted_PropertySetup.png)
 
 If it does, then we're almost ready to send our first test crash report to make sure everything is working!
 
@@ -119,7 +119,7 @@ Next, we need to copy the `crashpad_handler` executable from Crashpad and make s
 
 Just copy the executable and paste it right beside your compiled Godot executable. When finished, it should look something like this:
 
-TODO - add image here
+![Image showing crash_handler beside the compiled Godot executable](https://github.com/TwistedTwigleg/Godot_BacktraceModule/blob/main/wiki_images/Crashpad_GettingStarted_ApplicationFilepath.png)
 
 **NOTE:** When shipping any Godot applications that use this module, you will need to make sure to include `crashpad_handler` beside the executable! Without this file, the exported Godot application will be unable to send crash reports.
 
