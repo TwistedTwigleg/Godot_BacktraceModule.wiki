@@ -8,3 +8,6 @@ If you are looking to start integrating the module into your project, I would hi
 You can find all of the Wiki pages on the right side of the page for easy navigation.
 
 As the module continues to be developed, so too will the wiki. If you find something anything missing or have any feedback, please do not hesitate to make a new GitHub issue!
+
+If you are looking for documentation on how to use the Breakpad module, you can find it here:
+* [**Deprecated**: Breakpad Module setup](https://github.com/TwistedTwigleg/Godot_BacktraceModule/wiki/(Deprecated:-Breakpad-Module-only)-Getting-started-and-setup)
